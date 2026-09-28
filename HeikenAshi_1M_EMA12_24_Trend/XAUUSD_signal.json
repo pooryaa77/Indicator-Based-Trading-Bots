@@ -1,0 +1,26 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2025-10-30T08:07:03.943696+00:00",
+  "side": "neutral",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "sl_method": "atr_trailing",
+  "atr_period": 14,
+  "atr_multiplier": 1.5,
+  "trail": {
+    "enabled": true,
+    "tf": "1m",
+    "atr_period": 14,
+    "atr_multiplier": 1.5,
+    "only_tighten": true
+  },
+  "tp": 0.0,
+  "reason": "5m_Filter=short, 1m_State=long",
+  "is_range_zone": true,
+  "debug": "RangeCheck: 5m_EMA_Channel(H:3966.18 > C:3964.52 > L:3959.63), 1m_SL_Offset=4.74",
+  "artifacts": {
+    "heiken_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\1min5HA1224emas\\XAUUSD_heiken.png",
+    "ema_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\1min5HA1224emas\\XAUUSD_emas.png"
+  }
+}

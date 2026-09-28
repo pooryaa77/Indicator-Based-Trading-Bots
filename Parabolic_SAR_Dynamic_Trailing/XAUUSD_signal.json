@@ -1,0 +1,23 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2025-10-30T08:07:04.527151+00:00",
+  "side": "neutral",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "sl_method": "atr_trailing",
+  "trail": {
+    "enabled": true,
+    "tf": "1m",
+    "atr_period": 14,
+    "atr_multiplier": 1,
+    "only_tighten": true
+  },
+  "tp": 0.0,
+  "reason": "PSAR(0.02,0.02,0.2) cross on 1m",
+  "is_range_zone": false,
+  "debug": "prev_close2=3962.610, prev_psar2=3957.832, prev_close1=3964.290, prev_psar1=3958.210, crossed_up=False, crossed_down=False, sl_method=ATR_TRAILING",
+  "artifacts": {
+    "psar_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\parabolic\\XAUUSD_psar.png"
+  }
+}

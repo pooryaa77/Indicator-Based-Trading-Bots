@@ -1,0 +1,44 @@
+{
+  "symbol": "GBPUSD",
+  "interval": "1m",
+  "generated_at": "2026-02-24T08:11:02.892007+00:00",
+  "side": "neutral",
+  "entry_trigger": "none",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "trail": {
+    "enabled": false
+  },
+  "exit": {
+    "rsi": {
+      "enabled": false
+    }
+  },
+  "ma": {
+    "ma1": 1.347558563968336,
+    "ma2": 1.3474862894184272,
+    "ma3": 1.3477464027380917,
+    "ma4": 1.3484377928942117,
+    "ma5": 1.349130075336279,
+    "ma6": 1.349324965712104,
+    "ma7": 1.3492302542179888
+  },
+  "bollinger": {
+    "period": 20,
+    "stddev": 2.0,
+    "upper": 1.348016547186503,
+    "lower": 1.347020452813497,
+    "middle": 1.3475185,
+    "width_pips": 99.60943730060733
+  },
+  "atr": 0.00023382967989764544,
+  "is_range_zone": false,
+  "range_just_ended": false,
+  "reason": "BETWEEN_ENABLED=True; MARGIN_ENABLED=False margin_pips=5; HIGHRISK_ENABLED=False; Trend: bull1=False, bull2=False, bull3=False, bear1=True, bear2=True, bear3=True; Range=BB width=99.6 pips (th=500), USE_RANGE_FILTER=False; EntryBlocked=True; Trigger=Entry blocked by range or MA7 distance gates; SL_reason=none; TP_reason=none",
+  "debug": "ATR=0.00, BB_width_pips=99.6 (th=500), dist_ma7_ma4=79.2 (th=300), dist_ma7_ma3=148.4 (th=200)"
+}

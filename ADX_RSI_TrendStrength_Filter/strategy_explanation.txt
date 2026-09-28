@@ -1,0 +1,35 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        ADX & RSI Trend Strength Filter Trading Bot
+Category:         Indicator & Mathematical Trading Bot
+Instruments:      XAUUSD / Forex
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Algorithmic bot coupling the Average Directional Index (ADX) trend strength metric with RSI oscillator momentum.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+ADX (14-period) measures trend strength regardless of direction. Trades are only permitted when ADX > 25 (strong trend). Direction is determined by RSI crossing key thresholds.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+BUY: ADX > 25 and RSI crosses above 50.
+SELL: ADX > 25 and RSI crosses below 50.
+EXIT: ADX rolls over or trailing stop.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Prevents whipsaw losses during trendless consolidation regimes.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+autotrade.py, justchart.py, mt5_bootstrap.py.
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

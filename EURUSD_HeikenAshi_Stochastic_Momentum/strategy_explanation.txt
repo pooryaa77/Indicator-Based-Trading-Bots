@@ -1,0 +1,35 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        EURUSD Heiken Ashi & Stochastic Momentum Scalper
+Category:         Indicator & Mathematical Trading Bot
+Instruments:      XAUUSD / Forex
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Intraday trading system on EURUSD combining Heiken Ashi trend continuity with Stochastic Oscillator overbought/oversold momentum triggers.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Uses Heiken Ashi candles to establish trend bias, while the Stochastic Oscillator (%K=14, %D=3) pinpoints entry timing out of oversold (<20) or overbought (>80) zones.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+BUY: Green Heiken Ashi candle + Stochastic crossing above 20 from oversold.
+SELL: Red Heiken Ashi candle + Stochastic crossing below 80 from overbought.
+EXIT: Dynamic trailing stop or reverse Stochastic cross.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+EURUSD spread monitoring, percentage balance risk sizing, JSON signal synchronization.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+autotrade.py (order lifecycle), justchart.py (HA & Stochastic signals), mt5_bootstrap.py (MT5 interface).
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

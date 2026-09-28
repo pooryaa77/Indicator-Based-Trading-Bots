@@ -1,0 +1,44 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2025-12-16T08:22:03.166034+00:00",
+  "side": "neutral",
+  "entry_trigger": "none",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "trail": {
+    "enabled": false
+  },
+  "exit": {
+    "rsi": {
+      "enabled": false
+    }
+  },
+  "ma": {
+    "ma1": 4282.155820903836,
+    "ma2": 4281.334219769164,
+    "ma3": 4283.635004519494,
+    "ma4": 4288.186856207585,
+    "ma5": 4304.623348397935,
+    "ma6": 4306.298066668803,
+    "ma7": 4305.453594595435
+  },
+  "bollinger": {
+    "period": 20,
+    "stddev": 2.0,
+    "upper": 4288.637371405602,
+    "lower": 4276.146628594398,
+    "middle": 4282.392,
+    "width_pips": 1249.0742811203745
+  },
+  "atr": 1.9131126609980837,
+  "is_range_zone": false,
+  "range_just_ended": false,
+  "reason": "BETWEEN_ENABLED=False; MARGIN_ENABLED=False margin_pips=5; HIGHRISK_ENABLED=False; Trend: bull1=False, bull2=False, bull3=False, bear1=True, bear2=True, bear3=True; Range=BB width=1249.1 pips (th=500), USE_RANGE_FILTER=False; EntryBlocked=False; Trigger=; SL_reason=none; TP_reason=none",
+  "debug": "ATR=1.91, BB_width_pips=1249.1 (th=500), dist_ma7_ma4=1726.7 (th=500), dist_ma7_ma3=2181.9 (th=200)"
+}

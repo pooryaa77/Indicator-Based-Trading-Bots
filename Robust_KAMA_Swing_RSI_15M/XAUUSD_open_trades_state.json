@@ -1,0 +1,15 @@
+{
+  "open_trades": {
+    "334512314": {
+      "symbol": "XAUUSD",
+      "ticket": 334512314,
+      "side": "long",
+      "rule": 3,
+      "entry_trigger": "buy_trig3",
+      "volume": 0.01,
+      "opened_at_utc": "2026-05-11T07:00:03.026228+00:00"
+    }
+  },
+  "updated_at": "2026-05-11T09:32:44.008319+00:00",
+  "last_close_balance": 390.5300000000005
+}

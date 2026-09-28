@@ -1,0 +1,60 @@
+{
+  "last_close_balance": 2973.919999999999,
+  "open_trades": {
+    "334510312": {
+      "symbol": "XAUUSD",
+      "ticket": 334510312,
+      "side": "long",
+      "rule": 10,
+      "entry_trigger": "buy_trig_kalman",
+      "volume": 0.04,
+      "opened_at_utc": "2026-05-11T06:51:03.838797+00:00"
+    },
+    "334513421": {
+      "symbol": "XAUUSD",
+      "ticket": 334513421,
+      "side": "short",
+      "rule": 11,
+      "entry_trigger": "sell_trig_kalman",
+      "volume": 0.07,
+      "opened_at_utc": "2026-05-11T07:08:24.450381+00:00"
+    },
+    "334516468": {
+      "symbol": "XAUUSD",
+      "ticket": 334516468,
+      "side": "long",
+      "rule": 10,
+      "entry_trigger": "buy_trig_kalman",
+      "volume": 0.05,
+      "opened_at_utc": "2026-05-11T07:27:02.356619+00:00"
+    },
+    "334517219": {
+      "symbol": "XAUUSD",
+      "ticket": 334517219,
+      "side": "long",
+      "rule": 10,
+      "entry_trigger": "buy_trig_kalman",
+      "volume": 0.05,
+      "opened_at_utc": "2026-05-11T07:30:54.231904+00:00"
+    },
+    "334518497": {
+      "symbol": "XAUUSD",
+      "ticket": 334518497,
+      "side": "long",
+      "rule": 10,
+      "entry_trigger": "buy_trig_kalman",
+      "volume": 0.05,
+      "opened_at_utc": "2026-05-11T07:39:03.391424+00:00"
+    },
+    "334518704": {
+      "symbol": "XAUUSD",
+      "ticket": 334518704,
+      "side": "short",
+      "rule": 11,
+      "entry_trigger": "sell_trig_kalman",
+      "volume": 0.05,
+      "opened_at_utc": "2026-05-11T07:41:03.972424+00:00"
+    }
+  },
+  "updated_at": "2026-05-11T09:31:58.813878+00:00"
+}

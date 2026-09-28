@@ -1,0 +1,34 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        Multi-Timeframe Kalman Filter State Engine with Persistence
+Category:         Indicator & Mathematical Trading Bot
+Instruments:      XAUUSD (Gold) / 1D, 4H, 1H, 15M, 5M Timeframes
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Enterprise-grade multi-timeframe Kalman Filter trading bot capable of monitoring and trading across 5 timeframes simultaneously with persistent JSON state tracking.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Evaluates independent Kalman state vectors across 1D, 4H, 1H, 15M, and 5M candles. Manages active trades per timeframe via XAUUSD_active_trades.json, preventing state desynchronization.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+Timeframe-specific entries triggered when price confirms local Kalman trend in alignment with higher-timeframe state vector.
+EXIT: Dynamic trailing stops and automated trade journaling to CSV.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Individual risk limits per timeframe, multi-ticket trailing stop maintenance, and automatic ticket recovery upon restart.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+kalman_bot.py (multi-timeframe execution engine), kalman_limitedrange.py (bounded range filter module), backtester.py (multi-TF backtest harness), mt5_setup.py (MT5 connection setup).
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

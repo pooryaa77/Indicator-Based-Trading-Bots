@@ -1,0 +1,52 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2025-11-22T08:27:14.582368+00:00",
+  "side": "neutral",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "manual_rr": true,
+  "rr_value": 1.0,
+  "config": {
+    "strategy": {
+      "tf": "1m",
+      "ssmo_smooth": 5,
+      "ssmo_fast": 20,
+      "ssmo_slow": 37,
+      "ssmo_strong": true,
+      "mso_k1": 1.0,
+      "mso_k2": 3.0,
+      "mso_k3": 2.0,
+      "mso_cyc_smooth": 7
+    },
+    "range": {
+      "method": "DISABLED",
+      "tf": "N/A"
+    }
+  },
+  "trail": {
+    "enabled": false,
+    "tf": "1m",
+    "atr_period": 14,
+    "atr_multiplier": 1.2,
+    "only_tighten": true
+  },
+  "exit": {
+    "rsi": {
+      "enabled": false,
+      "tf": "1m",
+      "period": 14,
+      "overbought": 75.0,
+      "oversold": 25.0
+    }
+  },
+  "reason": "Strategy=No signal; Range=ADX filter disabled; TP=none",
+  "is_range_zone": false,
+  "debug": "ATR_offset(1m)=1.57",
+  "artifacts": {}
+}

@@ -1,0 +1,51 @@
+{
+  "open_trades": {
+    "334509850": {
+      "symbol": "XAUUSD",
+      "ticket": 334509850,
+      "side": "short",
+      "rule": 5,
+      "entry_trigger": "sell_trig2",
+      "volume": 0.04,
+      "opened_at_utc": "2026-05-11T06:49:21.955184+00:00"
+    },
+    "334510894": {
+      "symbol": "XAUUSD",
+      "ticket": 334510894,
+      "side": "short",
+      "rule": 5,
+      "entry_trigger": "sell_trig2",
+      "volume": 0.05,
+      "opened_at_utc": "2026-05-11T06:53:03.999042+00:00"
+    },
+    "334513441": {
+      "symbol": "XAUUSD",
+      "ticket": 334513441,
+      "side": "short",
+      "rule": 5,
+      "entry_trigger": "sell_trig2",
+      "volume": 0.05,
+      "opened_at_utc": "2026-05-11T07:08:38.562323+00:00"
+    },
+    "334518339": {
+      "symbol": "XAUUSD",
+      "ticket": 334518339,
+      "side": "long",
+      "rule": 7,
+      "entry_trigger": "buy_trig_between",
+      "volume": 0.05,
+      "opened_at_utc": "2026-05-11T07:38:03.403748+00:00"
+    },
+    "334518625": {
+      "symbol": "XAUUSD",
+      "ticket": 334518625,
+      "side": "short",
+      "rule": 5,
+      "entry_trigger": "sell_trig2",
+      "volume": 0.05,
+      "opened_at_utc": "2026-05-11T07:40:06.893134+00:00"
+    }
+  },
+  "updated_at": "2026-05-11T09:32:12.413403+00:00",
+  "last_close_balance": 693.5700000000003
+}

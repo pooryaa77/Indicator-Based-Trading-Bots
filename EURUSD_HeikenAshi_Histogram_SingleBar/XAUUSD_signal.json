@@ -1,0 +1,91 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2025-12-02T08:25:05.246128+00:00",
+  "side": "neutral",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "hybrid_atr_rsi",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "manual_rr": true,
+  "rr_value": 1.0,
+  "config": {
+    "trigger": {
+      "method": "MACD_HIST",
+      "tf": "1m",
+      "ema_fast": 9,
+      "ema_slow": 18,
+      "psar": {
+        "start": 0.02,
+        "increment": 0.02,
+        "max": 0.2
+      },
+      "stoch": {
+        "k_period": 14,
+        "d_period": 3,
+        "smooth_k": 1,
+        "mid": 50.0
+      },
+      "macd": {
+        "fast": 12,
+        "slow": 26,
+        "signal": 9
+      }
+    },
+    "trend": {
+      "method": "HEIKEN",
+      "tf": "5m",
+      "ha": {
+        "len1": 10,
+        "len2": 10
+      },
+      "psar": {
+        "start": 0.02,
+        "increment": 0.02,
+        "max": 0.2
+      }
+    },
+    "range": {
+      "method": "ADX",
+      "tf": "5m",
+      "ha_body_threshold": 0.5,
+      "ema_channel": {
+        "high_period": 34,
+        "low_period": 34,
+        "close_period": 200
+      },
+      "adx": {
+        "period": 14,
+        "threshold": 25.0,
+        "hyst_low": 20.0
+      }
+    }
+  },
+  "trail": {
+    "enabled": true,
+    "tf": "1m",
+    "atr_period": 14,
+    "atr_multiplier": 1.2,
+    "only_tighten": true
+  },
+  "exit": {
+    "rsi": {
+      "enabled": true,
+      "tf": "1m",
+      "period": 14,
+      "overbought": 80.0,
+      "oversold": 20.0
+    }
+  },
+  "reason": "Trend=Heiken(5m)=short; Range=ADX(5m)=22.90, in_range=True, range_just_ended=False, entry<25.0, low<20.0; Trigger=MACD_HIST: no zero-cross; RangeBreak=; Origin=none; TP=none",
+  "is_range_zone": true,
+  "range_just_ended": false,
+  "debug": "ATR_offset(1m)=1.72",
+  "artifacts": {
+    "heiken_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\HeikenHistone_EURUSD\\XAUUSD_heiken.png",
+    "ema_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\HeikenHistone_EURUSD\\XAUUSD_emas.png"
+  }
+}

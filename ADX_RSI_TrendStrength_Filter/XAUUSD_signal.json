@@ -1,0 +1,47 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2025-12-23T02:00:01.684696+00:00",
+  "side": "neutral",
+  "entry_trigger": "none",
+  "adx": 24.133584402029335,
+  "rsi": 55.80936299385526,
+  "entry_allowed": false,
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "trail": {
+    "enabled": false
+  },
+  "exit": {
+    "rsi": {
+      "enabled": false
+    }
+  },
+  "ma": {
+    "ma1": 4485.2743901175945,
+    "ma2": 4486.067823409733,
+    "ma3": 4482.285679309776,
+    "ma4": 4452.365571417166,
+    "ma5": 4413.144376171185,
+    "ma6": 4414.693043283549,
+    "ma7": 4413.97019156481
+  },
+  "bollinger": {
+    "period": 20,
+    "stddev": 2.0,
+    "upper": 4489.417834118609,
+    "lower": 4482.369165881391,
+    "middle": 4485.8935,
+    "width_pips": 704.8668237217498
+  },
+  "atr": 1.9943035831137144,
+  "is_range_zone": false,
+  "range_just_ended": false,
+  "reason": "BETWEEN_ENABLED=True; MARGIN_ENABLED=False margin_pips=5; HIGHRISK_ENABLED=True; ADX_ENABLED=True ADX=24.13 (min=25.0); RSI_ENABLED=True RSI=55.81 (buy_min=50.0, sell_max=50.0); Trend: bull1=True, bull2=True, bull3=True, bear1=False, bear2=False, bear3=False; Range=BB width=704.9 pips (th=500), USE_RANGE_FILTER=False; EntryBlocked=True; EntryAllowed=False; Trigger=Entry blocked: ADX 24.13 < 25.0; SL_reason=none; TP_reason=none",
+  "debug": "ADX=24.13 (min=25.0), RSI=55.81; ATR=1.99, BB_width_pips=704.9 (th=500), dist_ma7_ma4=3839.5 (th=300), dist_ma7_ma3=6831.5 (th=200)"
+}

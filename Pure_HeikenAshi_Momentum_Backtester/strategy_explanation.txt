@@ -1,0 +1,33 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        Pure Heiken Ashi Momentum Strategy & HTML Backtester
+Category:         Indicator & Mathematical Trading Bot
+Instruments:      XAUUSD / Forex
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Pure Heiken Ashi candlestick momentum trading system bundled with a custom Python backtester generating interactive HTML performance reports.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Evaluates pure Heiken Ashi candle dynamics (no lower shadow for strong uptrends, no upper shadow for strong downtrends) for directional entries.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+BUY on consecutive flat-bottom green candles; SELL on consecutive flat-top red candles.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Includes full backtesting suite (backtest.py) outputting equity curve visualization and trade statistics to HTML (HAStrategy.html).
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+autotrade.py (live bot), backtest.py (backtest engine), HAStrategy.html (report), justchart.py, mt5_bootstrap.py.
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

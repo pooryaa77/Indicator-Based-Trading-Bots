@@ -1,0 +1,44 @@
+{
+  "symbol": "EURUSD",
+  "interval": "1m",
+  "generated_at": "2026-02-28T07:15:04.007438+00:00",
+  "side": "neutral",
+  "entry_trigger": "none",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "trail": {
+    "enabled": false
+  },
+  "exit": {
+    "rsi": {
+      "enabled": false
+    }
+  },
+  "ma": {
+    "ma1": 1.1813348336097704,
+    "ma2": 1.1813200393086845,
+    "ma3": 1.1814465672431598,
+    "ma4": 1.1816692221157683,
+    "ma5": 1.1807401183524078,
+    "ma6": 1.1808865226264722,
+    "ma7": 1.1808165972809692
+  },
+  "bollinger": {
+    "period": 20,
+    "stddev": 2.0,
+    "upper": 1.181502130083842,
+    "lower": 1.180988869916158,
+    "middle": 1.1812455,
+    "width_pips": 51.32601676840486
+  },
+  "atr": 0.0002151420020465908,
+  "is_range_zone": false,
+  "range_just_ended": false,
+  "reason": "BETWEEN_ENABLED=True; MARGIN_ENABLED=False margin_pips=5; HIGHRISK_ENABLED=False; Trend: bull1=False, bull2=False, bull3=True, bear1=True, bear2=True, bear3=False; Range=BB width=51.3 pips (th=500), USE_RANGE_FILTER=False; EntryBlocked=True; Trigger=Entry blocked by range or MA7 distance gates; SL_reason=none; TP_reason=none",
+  "debug": "ATR=0.00, BB_width_pips=51.3 (th=500), dist_ma7_ma4=85.3 (th=300), dist_ma7_ma3=63.0 (th=200)"
+}

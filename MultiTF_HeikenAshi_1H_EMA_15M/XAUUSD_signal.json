@@ -1,0 +1,11 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "15m",
+  "generated_at": "2025-10-25T07:29:25.532476+00:00",
+  "side": "neutral",
+  "sl": 0.0,
+  "tp": 0.0,
+  "reason": "1h_Filter=long, 15m_State=short",
+  "is_range_zone": false,
+  "debug": "RangeCheck: 1h_HA_Body=2.46 (Threshold=0.5), 15m_SL_Offset=12.00"
+}

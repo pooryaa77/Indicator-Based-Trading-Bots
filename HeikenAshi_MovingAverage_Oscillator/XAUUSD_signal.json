@@ -1,0 +1,11 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2025-10-30T08:07:02.356825+00:00",
+  "side": "long",
+  "sl": 0.0,
+  "tp": 0.0,
+  "reason": "1m_HA=long, 1m_MAOscRising=True",
+  "is_range_zone": false,
+  "debug": "1m_MAOsc[-1]=-0.20779, MAOsc[-2]=-0.42211"
+}

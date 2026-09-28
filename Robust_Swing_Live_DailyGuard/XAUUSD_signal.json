@@ -1,0 +1,44 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2026-01-08T08:55:00.932885+00:00",
+  "side": "neutral",
+  "entry_trigger": "none",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "trail": {
+    "enabled": false
+  },
+  "exit": {
+    "rsi": {
+      "enabled": false
+    }
+  },
+  "ma": {
+    "ma1": 4424.443460386693,
+    "ma2": 4424.226361432964,
+    "ma3": 4425.852323934859,
+    "ma4": 4430.7761702994,
+    "ma5": 4446.823767932437,
+    "ma6": 4448.726405260777,
+    "ma7": 4447.787029457905
+  },
+  "bollinger": {
+    "period": 20,
+    "stddev": 2.0,
+    "upper": 4426.811081835819,
+    "lower": 4419.234918164179,
+    "middle": 4423.022999999999,
+    "width_pips": 757.6163671639733
+  },
+  "atr": 2.1805913719552974,
+  "is_range_zone": false,
+  "range_just_ended": false,
+  "reason": "BETWEEN_ENABLED=True; MARGIN_ENABLED=False margin_pips=5; HIGHRISK_ENABLED=False; Trend: bull1=False, bull2=False, bull3=False, bear1=True, bear2=True, bear3=True; Range=BB width=757.6 pips (th=500), USE_RANGE_FILTER=False; EntryBlocked=False; Trigger=; SL_reason=none; TP_reason=none",
+  "debug": "ATR=2.18, BB_width_pips=757.6 (th=500), dist_ma7_ma4=1701.1 (th=300), dist_ma7_ma3=2193.5 (th=200)"
+}

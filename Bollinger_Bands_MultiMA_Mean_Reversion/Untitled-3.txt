@@ -1,0 +1,138 @@
+ok now i want to develop a strategy but before it i will send you some codes of pine scrip from some indicators that going to be used in my strategy:
+1-Kalman Filter by mrKovacs101:
+//@version=6
+indicator('Adaptive Kalman Filter (1D Volatility Based)', overlay = true, shorttitle = 'AKF-1D-Vol')
+
+// =================================================================================================
+// 1. Inputs
+// =================================================================================================
+S = input.source(close, 'Source for filter')
+
+g1 = 'Adaptation Settings'
+int adapt_len = input.int(20, 'Adaptivity Lookback Length', minval = 1, group=g1)
+string vol_type = input.string('ATR', 'Volatility Measure', options=['ATR', 'StdDev'], group=g1)
+
+// Sensitivity multipliers
+float k_R = input.float(1.0, 'R Multiplier (Smoothing Sensitivity)', step = 0.1, group=g1,
+     tooltip='Scales Measurement Noise (R). Higher values increase smoothing during high volatility.')
+float k_Q = input.float(0.1, 'Q Multiplier (Adaptation Speed)', step = 0.01, group=g1,
+     tooltip='Scales Process Noise (Q). Higher values increase responsiveness.')
+
+Col = input.bool(true, 'Color for trends filtered data')
+
+// =================================================================================================
+// 2. Initialization
+// =================================================================================================
+// Initialize persistent variables
+var float kalman_est = na
+var float P = 1.0 // initial error covariance (uncertainty)
+
+// Define a small epsilon for numerical stability based on the instrument's tick size
+epsilon = syminfo.mintick * 10
+
+// =================================================================================================
+// 3. Adaptive Mechanism and Kalman Filter Algorithm
+// =================================================================================================
+
+// --- Calculate Volatility (V) ---
+float volatility = switch vol_type
+    'ATR' => ta.atr(adapt_len)
+    'StdDev' => ta.stdev(S, adapt_len)
+
+// The filter starts only when the volatility measure is available (not NaN)
+if not na(volatility)
+
+    // Initialize the estimate on the first valid bar if not already initialized
+    if na(kalman_est)
+        kalman_est := S
+
+    // --- Numerical Stability Check ---
+    // Ensure volatility is non-zero to prevent R=0 (which would lock the filter onto the price).
+    volatility := math.max(volatility, epsilon)
+
+    // --- Calculate Dynamic Noise Variances ---
+    // Variance is StdDev^2. We treat the volatility measure as the StdDev.
+    R = math.pow(k_R * volatility, 2)
+    Q = math.pow(k_Q * volatility, 2)
+
+    // =================================================================================================
+    // 4. Kalman Filter Algorithm (Scalar 1D)
+    // =================================================================================================
+
+    // --- 1. Prediction Step ---
+    pred = kalman_est // Predicted state (assumes random walk)
+    P_pred = P + Q // Predict next error covariance (increase uncertainty by dynamic Q)
+
+    // --- 2. Update Step ---
+    // Compute Kalman gain (K). K dynamically adjusts based on P_pred and dynamic R.
+    // Denominator (Innovation Covariance) is guaranteed > 0 because R > 0.
+    K = P_pred / (P_pred + R)
+
+    // Update estimate with the measurement (S)
+    kalman_est := pred + K * (S - pred)
+
+    // Update error covariance
+    P := (1 - K) * P_pred
+
+// =================================================================================================
+// 5. Plotting and Alerts
+// =================================================================================================
+plot(kalman_est, color = Col ? ta.rising(kalman_est, 1) ? color.green : color.red : color.blue, linewidth = 2, title = 'Adaptive Kalman Estimate')
+
+// Change from Falling to Rising
+
+if kalman_est[1] < kalman_est[2] and kalman_est > kalman_est[1]
+    alert("AKF-1D Trend Change: Falling -> Rising", alert.freq_once_per_bar)
+// Change from Rising to Falling
+if kalman_est[1] > kalman_est[2] and kalman_est < kalman_est[1]
+    alert("AKF-1D Trend Change: Rising -> Falling", alert.freq_once_per_bar)
+
+
+
+
+2-SMA:
+//@version=6
+indicator("ta.sma")
+plot(ta.sma(close, 15))
+
+// same on pine, but much less efficient
+pine_sma(x, y) =>
+    sum = 0.0
+    for i = 0 to y - 1
+        sum := sum + x[i] / y
+    sum
+plot(pine_sma(close, 15))
+
+
+
+
+
+ok now this is what i want to develop:
+rules:
+1-whenever kalman shows red we just allowed to enter sell position
+2-whenever kalman is green(bullish trend) we are just allowed to open buy position
+
+now i want to when SMA crossed Kalman from above to below open sell position(only if kalman is red) and whenever SMA crossed from below to above kalman open buy position only if kalman shows green
+
+SL is 1.4 atr but i must be able to change it to other multiplies of atr and you must give me a control parameter for it in configuration section of code
+this is the way of opening position:2-we open two positions each one 0.5 percent of balance and one of them has SL 1.4atr and 1.8 atr TP and the other one have 1.4atr SL which is trailing with price with 1.4atr distance and i must have a parameter in configuration part that i can choose every way i want
+
+the strategy must connect to mt5 and trade there i sent autotrade.py and mt5_bootstrap.py to you that you can have a sample of how you can do it remember that there must be ability to connect to the right port of mt5 in computer and i could specify like this:os.environ["MT5_PATH"] = r"C:\MetaTrader 5_C\terminal64.exe"
+and i must be able to enter user and password and server like mt5_bootstrap.py
+
+put connecting to mt5 in another file and the setup in another one
+
+this setup must be running on all of these time frames simontinusely:
+[1d,4h,1h,15m,5m,1m]
+and i must be able to choose which time frame be on to trade and which one be off
+
+we must have complete logs when it is run in termianl that i can completely understand what the code are doing
+
+and i need report of trades which must have these features:
+it must contains these columns:ticket,entrytime,exit time,sell or buy,the timeframe of the position,sl,tp exittime and amount of lose or win money of the postions 
+you can enter information of entry of positions when we enter position and when that position got closed you add exit information like profit and exit time to the same row
+
+
+and i want it to fetch it and calculate in with every new candle that arrives for opening positions
+
+and sl and tp must be send to mt5 as hard sl and hard tp

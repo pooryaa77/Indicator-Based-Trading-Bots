@@ -1,0 +1,33 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        Heiken Ashi & Stochastic Oscillator Multi-Asset Trader
+Category:         Indicator & Mathematical Trading Bot
+Instruments:      XAUUSD / Forex
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Comprehensive trading framework combining Heiken Ashi trend filtering with Stochastic Oscillator cycle turning points.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Stochastic %K/%D crossover in extreme zones confirms entry into continuing Heiken Ashi trends.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+BUY on bullish HA with Stochastic crossing above 20; SELL on bearish HA with Stochastic crossing below 80.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Dynamic risk lot sizing, spread threshold check.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+autotrade.py, justchart.py, mt5_bootstrap.py.
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

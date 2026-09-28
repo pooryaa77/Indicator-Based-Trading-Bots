@@ -1,0 +1,15 @@
+
+[2026-02-24T07:36:02.945687+00:00] OPEN ORDER ERROR (US30) side=long trigger=buy_trig_between: order_send() failed after filling retries: retcode=10017, comment=Trade disabled, filling=0, last_error=(1, 'Success'). last_res={'retcode': 10017, 'deal': 0, 'order': 0, 'volume': 0.0, 'price': 0.0, 'bid': 0.0, 'ask': 0.0, 'comment': 'Trade disabled', 'request_id': 0, 'retcode_external': 0, 'request': TradeRequest(action=1, magic=0, order=0, symbol='US30', volume=1.0, price=48886.4, stoplimit=0.0, sl=48877.18, tp=0.0, deviation=80, type=0, type_filling=0, type_time=0, expiration=0, comment='auto:US30:buy_trig_between', position=0, position_by=0)}
+  symbol: US30
+  side: long
+  entry_trigger: buy_trig_between
+  sl: 48877.181
+  tp: 0.0
+  volume_param: 1.0
+  request: {'action': 1, 'symbol': 'US30', 'volume': 1.0, 'type': 0, 'price': 48886.4, 'sl': 48877.18, 'tp': 0.0, 'deviation': 80, 'magic': 0, 'comment': 'auto:US30:buy_trig_between', 'type_filling': 0}
+  mt5_last_error: (1, 'Success')
+
+[2026-02-24T07:36:02.946790+00:00] Caller caught open-long exception: order_send() failed after filling retries: retcode=10017, comment=Trade disabled, filling=0, last_error=(1, 'Success'). last_res={'retcode': 10017, 'deal': 0, 'order': 0, 'volume': 0.0, 'price': 0.0, 'bid': 0.0, 'ask': 0.0, 'comment': 'Trade disabled', 'request_id': 0, 'retcode_external': 0, 'request': TradeRequest(action=1, magic=0, order=0, symbol='US30', volume=1.0, price=48886.4, stoplimit=0.0, sl=48877.18, tp=0.0, deviation=80, type=0, type_filling=0, type_time=0, expiration=0, comment='auto:US30:buy_trig_between', position=0, position_by=0)}
+  symbol: US30
+  reason: BETWEEN_ENABLED=True; MARGIN_ENABLED=False margin_pips=5; HIGHRISK_ENABLED=False; Trend: bull1=True, bull2=True, bull3=False, bear1=False, bear2=False, bear3=True; Range=BB width=1505.5 pips (th=500), USE_RANGE_FILTER=False; EntryBlocked=False; Trigger=BETWEEN: price between MA4 & MA7 + (MA1,MA2 > MA3) + reach MA3; SL_reason=ATR*1.2 + extra 22p; TP_reason=ATR TP: entry + 1.8*ATR (band>250p)
+  entry_trigger: buy_trig_between

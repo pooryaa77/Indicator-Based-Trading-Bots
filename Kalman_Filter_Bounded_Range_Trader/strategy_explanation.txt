@@ -1,0 +1,35 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        Kalman Filter Range-Bounded Algorithmic Trader
+Category:         Indicator & Mathematical Trading Bot
+Instruments:      XAUUSD (Gold) / Multi-Timeframe
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Specialized edition of the Kalman Filter bot featuring mathematical range boundary filters to prevent trading during tight consolidation bands.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Calculates rolling volatility boundaries around the Kalman estimate. Trades are strictly conditioned upon the price breaking out of the bounded equilibrium channel with confirmed momentum.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+BUY: Breakout above upper range boundary with bullish Kalman gradient.
+SELL: Breakdown below lower range boundary with bearish Kalman gradient.
+EXIT: Trailing stop or mean reversion back into range.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Limits drawdown during sideways chop; strict stop loss placement at channel midpoints.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+kalman_bot.py (range-bounded execution bot), backtester.py (historical simulation engine), mt5_setup.py (connection initialization).
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

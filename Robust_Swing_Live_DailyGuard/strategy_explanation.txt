@@ -1,0 +1,33 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        Robust KAMA & Swing RSI Live Bot with Daily Loss Guard
+Category:         Indicator & Mathematical Trading Bot
+Instruments:      XAUUSD / Forex
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Production-hardened live trading bot featuring a Daily Loss Guardrail state machine to enforce risk discipline.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Monitors cumulative daily profit and loss via XAUUSD_daily_guard_state.json. Automatically terminates trading for the day if maximum daily drawdown limit is reached.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+Standard Robust Swing signals conditioned on daily loss limit not breached.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Daily capital preservation circuit breaker protecting trading accounts.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+autotrade.py, justchart.py, mt5_bootstrap.py.
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

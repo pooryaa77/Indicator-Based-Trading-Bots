@@ -1,0 +1,25 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2026-05-11T09:29:25.331364+00:00",
+  "side": "neutral",
+  "entry_trigger": "none",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "atr": 2.030529071515115,
+  "is_range_zone": true,
+  "bollinger": {
+    "period": 20,
+    "stddev": 2.0,
+    "upper": 4670.625187806966,
+    "lower": 4658.331812193032,
+    "middle": 4664.478499999999
+  },
+  "reason": "Hybrid Block: True | Trigger: Entry blocked: Hurst=0.44 (Needs > 0.55)",
+  "debug": "Hurst H1: 0.44 | Kalman Bull: False | Bear: True"
+}

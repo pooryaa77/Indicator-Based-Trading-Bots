@@ -1,0 +1,80 @@
+{
+  "symbol": "XAUUSD",
+  "interval": "1m",
+  "generated_at": "2025-11-03T11:42:04.386500+00:00",
+  "side": "neutral",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "sl_method": "hybrid_atr_rsi",
+  "atr_period": 14,
+  "atr_multiplier": 1.5,
+  "config": {
+    "trigger": {
+      "method": "PSAR_CROSS",
+      "tf": "1m",
+      "ema_fast": 12,
+      "ema_slow": 24,
+      "psar": {
+        "start": 0.02,
+        "increment": 0.02,
+        "max": 0.2
+      },
+      "stoch": {
+        "k_period": 14,
+        "d_period": 3,
+        "smooth_k": 1,
+        "mid": 50.0
+      }
+    },
+    "trend": {
+      "method": "HEIKEN",
+      "tf": "15m",
+      "ha": {
+        "len1": 10,
+        "len2": 10
+      },
+      "psar": {
+        "start": 0.02,
+        "increment": 0.02,
+        "max": 0.2
+      }
+    },
+    "range": {
+      "method": "ADX",
+      "tf": "15m",
+      "ha_body_threshold": 0.5,
+      "ema_channel": {
+        "high_period": 34,
+        "low_period": 34,
+        "close_period": 200
+      },
+      "adx": {
+        "period": 14,
+        "threshold": 25.0
+      }
+    }
+  },
+  "trail": {
+    "enabled": true,
+    "tf": "1m",
+    "atr_period": 14,
+    "atr_multiplier": 1.5,
+    "only_tighten": true
+  },
+  "exit": {
+    "rsi": {
+      "enabled": true,
+      "tf": "1m",
+      "period": 14,
+      "overbought": 75.0,
+      "oversold": 25.0
+    }
+  },
+  "reason": "Trend=Heiken(15m)=short; Range=ADX(15m)=17.86 < 25.0; Trigger=PSAR_CROSS: no cross",
+  "is_range_zone": true,
+  "debug": "ATR_offset(1m)=2.42",
+  "artifacts": {
+    "heiken_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\heiken SAR\\XAUUSD_heiken.png",
+    "ema_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\heiken SAR\\XAUUSD_emas.png"
+  }
+}

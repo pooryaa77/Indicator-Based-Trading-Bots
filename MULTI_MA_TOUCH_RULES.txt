@@ -1,0 +1,31 @@
+ok are these rules correct?
+Rule1:not range & not between & bullish1 & bullish2 & reach ma3 buy
+Rule2:not range & not between & bullish1 & reach ma4 buy
+Rule3:not range & not between & bullish3 & reach ma6 buy
+Rule4:not range & not between & bearish1 & bearish2 & reach ma3 sell
+Rule5:not range & not between & bearish1 & reach ma4 sell
+Rule6:not range & not between & bearish3 & reach ma5 sell
+Rule7:not range & between MA4 and MA7 & bullish2 and reach ma3 buy
+Rule8:not range & between MA4 and MA7 & bearish2 and reach ma3 sell
+
+
+
+
+MA's: 
+ma1:smothed MA 13 for closes 
+ma2:exponential MA 18 for closes 
+ma3:exponential MA 50 for closes 
+ma4:linear weighted MA 500 for Low 
+ma5:exponential MA 1600 for low 
+ma6:exponential MA 1600 for high 
+ma7:exponential MA 1600 for close 
+
+this is my setup: 
+bullish trend:we have 3 bullish trend: 
+bullish1:ma3 be higher than ma4 
+bullish2:both of ma1 and ma2 be higher than ma3 
+bullish3:ma3 be higher than ma5 
+bearish trend:we have 3 bearish trend: 
+bearish1:ma3 be lower than ma4 
+bearish2:both of ma1 and ma2 be lower than ma3 
+bearish3:ma3 be lower than ma6

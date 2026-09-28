@@ -1,0 +1,84 @@
+{
+  "symbol": "EURUSD",
+  "interval": "1m",
+  "generated_at": "2025-11-08T10:15:02.997367+00:00",
+  "side": "neutral",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "manual_rr": true,
+  "rr_value": 1.4,
+  "config": {
+    "trigger": {
+      "method": "STOCH_MID_CROSS",
+      "tf": "1m",
+      "ema_fast": 9,
+      "ema_slow": 18,
+      "psar": {
+        "start": 0.02,
+        "increment": 0.02,
+        "max": 0.2
+      },
+      "stoch": {
+        "k_period": 14,
+        "d_period": 3,
+        "smooth_k": 1,
+        "mid": 50.0
+      }
+    },
+    "trend": {
+      "method": "PSAR_TREND",
+      "tf": "5m",
+      "ha": {
+        "len1": 10,
+        "len2": 10
+      },
+      "psar": {
+        "start": 0.02,
+        "increment": 0.02,
+        "max": 0.2
+      }
+    },
+    "range": {
+      "method": "ADX",
+      "tf": "5m",
+      "ha_body_threshold": 0.5,
+      "ema_channel": {
+        "high_period": 34,
+        "low_period": 34,
+        "close_period": 200
+      },
+      "adx": {
+        "period": 14,
+        "threshold": 25.0
+      }
+    }
+  },
+  "trail": {
+    "enabled": false,
+    "tf": "1m",
+    "atr_period": 14,
+    "atr_multiplier": 1.2,
+    "only_tighten": true
+  },
+  "exit": {
+    "rsi": {
+      "enabled": false,
+      "tf": "1m",
+      "period": 14,
+      "overbought": 75.0,
+      "oversold": 25.0
+    }
+  },
+  "reason": "Trend=PSAR(5m)=above-price→short; Range=ADX(5m)=30.51 < 25.0; Trigger=STOCH_MID_CROSS: no cross; TP=none",
+  "is_range_zone": false,
+  "debug": "ATR_offset(1m)=0.00",
+  "artifacts": {
+    "heiken_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\EURUSD_SARstoch5min\\EURUSD_heiken.png",
+    "ema_png": "C:\\Users\\pooryahz\\Desktop\\Gamma\\Indicator base\\EURUSD_SARstoch5min\\EURUSD_emas.png"
+  }
+}

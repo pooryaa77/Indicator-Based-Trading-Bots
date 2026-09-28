@@ -1,0 +1,44 @@
+{
+  "symbol": "US30",
+  "interval": "1m",
+  "generated_at": "2026-02-24T07:55:03.266076+00:00",
+  "side": "neutral",
+  "entry_trigger": "none",
+  "sl": 0.0,
+  "sl_initial": 0.0,
+  "tp": 0.0,
+  "tp_method": "none",
+  "sl_method": "atr_static",
+  "atr_period": 14,
+  "atr_multiplier": 1.2,
+  "trail": {
+    "enabled": false
+  },
+  "exit": {
+    "rsi": {
+      "enabled": false
+    }
+  },
+  "ma": {
+    "ma1": 48882.849408247304,
+    "ma2": 48881.40610662248,
+    "ma3": 48883.88676126385,
+    "ma4": 48867.692566866266,
+    "ma5": 49028.28779696477,
+    "ma6": 49039.05369603947,
+    "ma7": 49033.73001584067
+  },
+  "bollinger": {
+    "period": 20,
+    "stddev": 2.0,
+    "upper": 48887.24538288144,
+    "lower": 48874.254617118546,
+    "middle": 48880.74999999999,
+    "width_pips": 1299.0765762893716
+  },
+  "atr": 5.446534959659474,
+  "is_range_zone": false,
+  "range_just_ended": false,
+  "reason": "BETWEEN_ENABLED=True; MARGIN_ENABLED=False margin_pips=5; HIGHRISK_ENABLED=False; Trend: bull1=True, bull2=False, bull3=False, bear1=False, bear2=True, bear3=True; Range=BB width=1299.1 pips (th=500), USE_RANGE_FILTER=False; EntryBlocked=False; Trigger=; SL_reason=none; TP_reason=none",
+  "debug": "ATR=5.45, BB_width_pips=1299.1 (th=500), dist_ma7_ma4=16603.7 (th=300), dist_ma7_ma3=14984.3 (th=200)"
+}

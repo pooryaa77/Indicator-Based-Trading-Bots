@@ -1,0 +1,15 @@
+{
+  "last_close_balance": 829.0699999999999,
+  "open_trades": {
+    "40531451": {
+      "symbol": "XAUUSD.x",
+      "ticket": 40531451,
+      "side": "long",
+      "rule": 1,
+      "entry_trigger": "buy_trig1",
+      "volume": 0.01,
+      "opened_at_utc": "2026-02-10T06:18:02.193858+00:00"
+    }
+  },
+  "updated_at": "2026-02-10T07:47:01.410169+00:00"
+}

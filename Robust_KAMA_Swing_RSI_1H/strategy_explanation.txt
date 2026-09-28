@@ -1,0 +1,35 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        Robust KAMA Channels & Swing RSI Swing Trader (1-Hour)
+Category:         Indicator & Mathematical Trading Bot
+Instruments:      XAUUSD (Gold) / 1-Hour (H1)
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Macro swing trading bot capturing multi-day gold trends using 1-Hour Robust KAMA envelope bands and KAMA-smoothed RSI momentum.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Operates on 1-hour bars utilizing 200-period ATR macro volatility bounds. Ratcheting support/resistance provides wide structural stops adapted to institutional liquidity cycles.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+BUY Entry: Close breaks above resistance + 0.1*ATR with Swing >= 50.
+SELL Entry: Close breaks below support - 0.1*ATR with Swing <= 50.
+EXIT: Trend flip or trailing support/resistance touch.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Conservative 0.5% risk per trade, wider pip thresholds (SL min 120 pips, extra buffers), freerisk break-even adjustment.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+autotrade.py (macro order executor), justchart.py (1-hour technical signal generator), mt5_bootstrap.py (MT5 connection bootstrap).
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================
